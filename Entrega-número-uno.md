@@ -1,7 +1,7 @@
 ## Secciones
 * [Introducción y motivación](#introducci%C3%B3n-y-motivaci%C3%B3n)
 * [Descripción y exploración inicial de los datos](#descripci%C3%B3n-y-exploraci%C3%B3n-inicial-de-los-datos)
-* [Temática a abordar](#tematica-a-abordar)
+* [Temática a abordar](#tem%C3%A1tica-a-abordar)
 
 ## Introducción y motivación
 
