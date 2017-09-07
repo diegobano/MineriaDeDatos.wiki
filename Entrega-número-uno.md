@@ -1,3 +1,3 @@
-Entrega número uno. [Un link a algo de más abajo][Datos]
+Entrega número uno. [Un link a algo de más abajo](#datos)
 
-- ## [Datos]
+- ## Datos(#datos)
