@@ -4,4 +4,4 @@ Esta corresponde a la wiki dedicada a mostrar los avances y resultados obtenidos
 
 Las distintas secciones de la página son:
 
-* [Entrega preliminar](https://github.com/diegobano/MineriaDeDatos/wiki/Entrega-n%C3%BAmero-uno)
+* [Entrega inicial](https://github.com/diegobano/MineriaDeDatos/wiki/Entrega-n%C3%BAmero-uno)
