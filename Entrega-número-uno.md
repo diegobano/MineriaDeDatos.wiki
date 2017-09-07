@@ -1,4 +1,4 @@
 
-- # Exploración de datos
+- ## Exploración de datos
 
-- # Caracterización de datos
+- ## Caracterización de datos
