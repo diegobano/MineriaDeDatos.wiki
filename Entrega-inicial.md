@@ -22,7 +22,7 @@ En total, existen 695 entidades o observaciones distintas, cada una correspondie
 
 | Variable | Descripción|
 |:------------:|:---------------------:|
-| Nro de académicos por institución | Corresponde al total de académicos inscritos en cada institución educacional, como un total y separados entre hombres y mujeres |
+| Número de académicos por institución | Corresponde al total de académicos inscritos en cada institución educacional, como un total y separados entre hombres y mujeres |
 | Promedio de Edad de los Académicos | Promedio de edad de los académicos, se entrega el promedio entre todos y separado entre hombres y mujeres. |
 | Rangos de Edad de Académicos | Corresponde a la cantidad de académicos en los rangos de menos de 35, entre 35 y 44, entre 45 y 54, entre 55 y 64, 65 y más o sin informar, separado entre hombres y mujeres |
 | Número de instituciones en que trabajan los académicos | Indica la cantidad de académicos que trabajan en 1, 2 o 3 o más instituciones a la vez en el periodo observado |
