@@ -1,31 +1,4 @@
-Entrega número uno. [Un link a algo de más abajo](#datos)
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-- # Datos
+
+- # Exploración de datos
+
+- # Caracterización de datos
