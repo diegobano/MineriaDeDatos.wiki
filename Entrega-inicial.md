@@ -96,6 +96,17 @@ Contiene información de las carreras e instituciones de educación superior par
 | Área | Área de la carrera |
 | Acreditación carrera | Estado de acreditación de la carrera a una determinada fecha (acreditada o no acreditada). |
 
+### Análisis preliminar
+
+Debido a la incertidumbre que aun tiene el grupo con respecto a cuáles datos serán o no útiles para el proyecto a realizar, se realizaron mientras algunos gráficos con los datos de matrícula, como se puede observar en las imágenes a continuación:
+
+![Proveniencia de estudiantes a Universidades](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/uni.png?raw=true)
+
+![Proveniencia de estudiantes a CFT](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/cft.png?raw=true)
+
+![Proveniencia de estudiantes a IP](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/ip.png?raw=true)
+
+
 ## Temática a abordar
 
 La problemática a tratar en este proyecto se basa en el análisis y minería de datos de instituciones de educación superior. Debido a la gran cantidad de datos disponibles en torno al tema se hace necesario un análisis exhaustivo, que nos permita inferir información de los datos que no es notoria a simple vista. 
