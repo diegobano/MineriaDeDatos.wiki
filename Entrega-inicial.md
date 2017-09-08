@@ -5,7 +5,11 @@
 
 ## Introducción y motivación
 
-Cada año, decenas de miles de personas postulan y entran a estudiar a distintas universidades, centros de formación técnica e institutos a lo largo de nuestro país, motivados por la gran cantidad de estudiantes que entran cada año a estos centros de educación superior y por la importancia que adquiere la educación superior en una sociedad en la que cada día se necesitan más profesionales, es que se hace necesario un análisis exhaustivo de los datos de quienes ingresan y quienes egresan de estos establecimientos, para servir como guía y orientar a quienes estén interesados en el tema, además de extraer información que permita deducir sesgos y correlaciones en estos datos.
+Cada año, decenas de miles de personas postulan y entran a estudiar a las cerca de 200 distintas universidades, centros de formación técnica e institutos a lo largo de nuestro país, generando una gran cantidad de datos en el proceso. 
+
+Motivados por la inmenso número de estudiantes que entran cada año a estos centros de educación superior y por la importancia que adquiere la educación superior en una sociedad en la que cada día se necesitan más profesionales, es que se hace necesario un análisis exhaustivo de los datos de quienes ingresan y egresan de estos establecimientos, para servir como guía y orientar a quienes estén interesados en el tema, además de extraer información que permita deducir sesgos y correlaciones en estos datos.
+
+Nuestro objetivo principal en el desarrollo de este proyecto es poder encontrar relaciones claras a partir de los datos obtenidos, analizando la información de los estudiantes al momento de postular a una carrera y los resultados al egresar (medidos en el ingreso) y ojalá poder crear un predictor que reciba los datos de una persona y la universidad/carrera a la que quiere entrar y calcule su ingreso promedio una vez que salga a trabajar.
 
 ## Descripción y exploración inicial de los datos
 
@@ -21,8 +25,8 @@ En total, existen 695 entidades o observaciones distintas, cada una correspondie
 
 
 | Variable | Descripción|
-|:------------:|:---------------------:|
-| Número de académicos por institución | Corresponde al total de académicos inscritos en cada institución educacional, como un total y separados entre hombres y mujeres |
+|:--------:|:-------------------------:|
+| Nro de académicos por institución | Corresponde al total de académicos inscritos en cada institución educacional, como un total y separados entre hombres y mujeres |
 | Promedio de Edad de los Académicos | Promedio de edad de los académicos, se entrega el promedio entre todos y separado entre hombres y mujeres. |
 | Rangos de Edad de Académicos | Corresponde a la cantidad de académicos en los rangos de menos de 35, entre 35 y 44, entre 45 y 54, entre 55 y 64, 65 y más o sin informar, separado entre hombres y mujeres |
 | Número de instituciones en que trabajan los académicos | Indica la cantidad de académicos que trabajan en 1, 2 o 3 o más instituciones a la vez en el periodo observado |
@@ -90,10 +94,10 @@ Contiene información de las carreras e instituciones de educación superior par
 | Ingreso promedio al 4° año de titulación | Sueldo promedio de los egresados al 4° año de titularse |
 | Arancel anual 2011 | Arancel de la carrera el año 2011 |
 
-
 ## Temática a abordar
 
 La problemática a tratar en este proyecto se basa en el análisis y minería de datos de instituciones de educación superior. Debido a la gran cantidad de datos disponibles en torno al tema se hace necesario un análisis exhaustivo, que nos permita inferir información de los datos que no es notoria a simple vista. 
+
 Se pretenden abordar dos temáticas en torno a estos datos; la primera de ellas es buscar una correlación entre el tipo de colegio desde donde ingresan los alumnos (ya sea municipal, particular subvencionado o particular pagado) o bien el género de los alumnos; y el sueldo promedio que se espera que reciban los alumnos, en base a las carreras que estudian. Esto permitiría encontrar sesgos que marquen diferencia entre el tipo de educación recibida por los alumnos y la expectativa salarial de los mismos. Esta problemática se abordará mediante los datasets de matriculados y de carreras e instituciones, ya que el primer datasets nos entrega datos de la cantidad de matriculados en las carreras y hace distinciones por género y edad de los matriculados, presentando además el porcentaje de los mismos que viene de distintos establecimientos educacionales, mientras que el segundo nos entrega información de las carreras en sí y de sus expectativas salariales..
 
 Un segundo tema a tratar es el verificar si se puede entrenar un clasificador, que nos entregue la expectativa salarial de los alumnos (clase) en base a un vector de características de entrada, que contenga información del tipo de institución, el área de la carrera de estudio, el arancel de la carrera, la duración de la carrera y la deserción de la carrera. De poder construirse ese clasificador el ideal es estudiar la sensibilidad de la salida ante distintas entradas, esto es, ver el desempeño del clasificador cuando ya no se utilizan todas las características mencionadas anteriormente, sino solo algunas, para determinar correlaciones entre el vector de entradas y la salida. Esto se puede lograr mediante el dataset carrera e instituciones y un clasificador tal como knn y en caso de obtener buenos resultados utilizar un clasificador más sofisticado, como redes neuronales.
