@@ -102,7 +102,7 @@ Debido a la incertidumbre que aun tiene el grupo con respecto a cuáles datos se
 
 ![Proveniencia de estudiantes a Universidades](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/uni.png?raw=true)
 
-![Proveniencia de estudiantes a CFT](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/cft.png?raw=true)
+![Proveniencia de estudiantes a CFT](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/CFT.png?raw=true)
 
 ![Proveniencia de estudiantes a IP](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/ip.png?raw=true)
 
