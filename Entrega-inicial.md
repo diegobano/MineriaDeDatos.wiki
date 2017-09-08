@@ -32,6 +32,46 @@ En total, existen 695 entidades o observaciones distintas, cada una correspondie
 | Promedio de horas académicas contratadas a la semana por académico | Señala el promedio de horas general total, de mujeres y de hombres |
 | Número de académicos por rango de horas contratadas | Indica la cantidad de académicos por institución ordenados en rangos de menos de 11 horas, entre 11 y 22 horas, entre 23 y 38 horas, 39 horas o más y no informado. |
 
+### 2. Matriculados
+Corresponde a la información de los estudiantes matriculados desde el año 2008 al 2011 en las distintas instituciones del país. Por ejemplo, para el año 2011 se tienen 12493 observaciones (filas) y 58 columnas, indicando distintos atributos. Entre los atributos más importantes destacan:
+
+| Variable | Descripción|
+|:--------:|:-------------------------:|
+| Total matriculados | Corresponde al número total de matriculados en la institución y carrera determinada, además se dividen por género|
+| Clasificación institución | Corresponde al tipo de institución: instituto profesional, centro de formación técnica y Universidad |
+| Nombre institución | Nombre de la institución de educación superior. Ej: Universidad de Chile |
+| Ciudad | Ciudad donde se dicta la respectiva carrera e institución |
+| Región | Región donde se dicta la respectiva carrera e institución |
+| Nombre carrera | Nombre de la respectiva carrera |
+| Área | Área de la carrera. Ej: Artes, humanidades, ciencias físicas |
+| Duración estudio carrera | Duración en semestres de la carrera |
+| Colegio de procedencia | Recuento de personas que viene de colegio particular subvencionado, particular pagado y municipal |
+
+### 3. Carrera e instituciones
+
+Contiene información de las carreras e instituciones de educación superior para los años 2010 y 2011, conteniendo los siguientes campos:
+
+| Variable | Descripción|
+|:--------:|:-------------------------:|
+| Tipo de institución | Universidad estatal, Universidad particular con aporte, Universidad privada, Instituto profesional, Centro de formación técnica o de Fuerzas armadas. |
+| Institución | Nombre de la institución |
+| Sede | Campus donde se ofrece la carrera |
+| Región | Región donde se ubica el campus |
+| Carrera | Nombre de la carrera |
+| Horario | Formato en que se imparten las clases, puede ser diurno, vespertino, a distancia, semipresencial y otros. |
+| Notas EM | Porcentaje de ponderación de las notas de enseñanza media para calcular puntaje de ingreso |
+| Prueba lenguaje | Porcentaje de ponderación de la prueba PSU de lenguaje para calcular puntaje de ingreso |
+| Prueba matemáticas| Porcentaje de ponderación de la prueba PSU de matemáticas para calcular puntaje de ingreso |
+| Prueba ciencias| Porcentaje de ponderación de la prueba PSU de ciencias para calcular puntaje de ingreso |
+| Otros | Otras pruebas o requisitos de la carrera |
+| Vacantes primer semestre | Número de cupos disponible para ingreso a la carrera |
+| Vacantes segundo semestre | Número de cupos disponibles para ingreso a la carrera en el segundo semestre |
+| Valor matrícula | Valor en pesos de la matrícula |
+| Valor arancel | Valor total de la carrera al año |
+| Duración semestres | Duración de la carrera en semestres |
+| Área | Área de la carrera |
+| Acreditación carrera | Estado de acreditación de la carrera a una determinada fecha (acreditada o no acreditada). |
+
 
 ## Temática a abordar
 
