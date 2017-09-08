@@ -17,7 +17,40 @@ El conjunto de datos que se utilizará de aquí en adelante fue obtenido de *Ins
 
 En particular, el *Data Set* completo consiste en los siguientes conjuntos:
 
-### 1. Académicos
+### 1. Matriculados
+Corresponde a la información de los estudiantes matriculados desde el año 2008 al 2011 en las distintas instituciones del país. Por ejemplo, para el año 2011 se tienen 12493 observaciones (filas) y 58 columnas, indicando distintos atributos. Entre los atributos más importantes destacan:
+
+| Variable | Descripción|
+|:--------:|:-------------------------:|
+| Total matriculados | Corresponde al número total de matriculados en la institución y carrera determinada, además se dividen por género|
+| Clasificación institución | Corresponde al tipo de institución: instituto profesional, centro de formación técnica y Universidad |
+| Nombre institución | Nombre de la institución de educación superior. Ej: Universidad de Chile |
+| Ciudad | Ciudad donde se dicta la respectiva carrera e institución |
+| Región | Región donde se dicta la respectiva carrera e institución |
+| Nombre carrera | Nombre de la respectiva carrera |
+| Área | Área de la carrera. Ej: Artes, humanidades, ciencias físicas |
+| Duración estudio carrera | Duración en semestres de la carrera |
+| Colegio de procedencia | Recuento de personas que viene de colegio particular subvencionado, particular pagado y municipal |
+
+### 2. Carrera e instituciones
+
+Contiene información de las carreras e instituciones de educación superior para el año 2011, conteniendo los siguientes campos:
+
+| Variable | Descripción|
+|:--------:|:-------------------------:|
+| Acreditación de la institución | Cantidad de años de acreditación de la institución |
+| Tipo de Institución | Centro de formación técnica, institutos profesionales o universidades |
+| Nombre institución | Nombre de la institución |
+| Área | Área de la carrera. Ej: Salud, economía, tecnología, educación, etc |
+| Carrera genérica | Nombre genérico de la carrera |
+| Nombre específico carrera | Nombre de la carrera de acuerdo a la institución |
+| % de alumnos provenientes de colegio subvencionado | Porcentaje de alumnos de la institución que provienen de colegios subvencionados (tanto municipales como particulares) |
+| Deserción al primer año | Porcentajes de alumnos que desertan la carrera al primer año de estudios |
+| Duración real de la carrera | Duración de la carrera en semestres |
+| Ingreso promedio al 4° año de titulación | Sueldo promedio de los egresados al 4° año de titularse |
+| Arancel anual 2011 | Arancel de la carrera el año 2011 |
+
+### 3. Académicos
 
 Esta corresponde a toda la información disponible acerca de los distintos académicos distribuidos en todas las instituciones de educación superior del país, con información desde el año 2008 al año 2011.
 
@@ -36,22 +69,9 @@ En total, existen 695 entidades o observaciones distintas, cada una correspondie
 | Promedio de horas académicas contratadas a la semana por académico | Señala el promedio de horas general total, de mujeres y de hombres |
 | Número de académicos por rango de horas contratadas | Indica la cantidad de académicos por institución ordenados en rangos de menos de 11 horas, entre 11 y 22 horas, entre 23 y 38 horas, 39 horas o más y no informado. |
 
-### 2. Matriculados
-Corresponde a la información de los estudiantes matriculados desde el año 2008 al 2011 en las distintas instituciones del país. Por ejemplo, para el año 2011 se tienen 12493 observaciones (filas) y 58 columnas, indicando distintos atributos. Entre los atributos más importantes destacan:
 
-| Variable | Descripción|
-|:--------:|:-------------------------:|
-| Total matriculados | Corresponde al número total de matriculados en la institución y carrera determinada, además se dividen por género|
-| Clasificación institución | Corresponde al tipo de institución: instituto profesional, centro de formación técnica y Universidad |
-| Nombre institución | Nombre de la institución de educación superior. Ej: Universidad de Chile |
-| Ciudad | Ciudad donde se dicta la respectiva carrera e institución |
-| Región | Región donde se dicta la respectiva carrera e institución |
-| Nombre carrera | Nombre de la respectiva carrera |
-| Área | Área de la carrera. Ej: Artes, humanidades, ciencias físicas |
-| Duración estudio carrera | Duración en semestres de la carrera |
-| Colegio de procedencia | Recuento de personas que viene de colegio particular subvencionado, particular pagado y municipal |
 
-### 3. Oferta académica
+### 4. Oferta académica
 
 Contiene información de las carreras e instituciones de educación superior para los años 2010 y 2011, conteniendo los siguientes campos:
 
@@ -75,24 +95,6 @@ Contiene información de las carreras e instituciones de educación superior par
 | Duración semestres | Duración de la carrera en semestres |
 | Área | Área de la carrera |
 | Acreditación carrera | Estado de acreditación de la carrera a una determinada fecha (acreditada o no acreditada). |
-
-### 4. Carrera e instituciones
-
-Contiene información de las carreras e instituciones de educación superior para el año 2011, conteniendo los siguientes campos:
-
-| Variable | Descripción|
-|:--------:|:-------------------------:|
-| Acreditación de la institución | Cantidad de años de acreditación de la institución |
-| Tipo de Institución | Centro de formación técnica, institutos profesionales o universidades |
-| Nombre institución | Nombre de la institución |
-| Área | Área de la carrera. Ej: Salud, economía, tecnología, educación, etc |
-| Carrera genérica | Nombre genérico de la carrera |
-| Nombre específico carrera | Nombre de la carrera de acuerdo a la institución |
-| % de alumnos provenientes de colegio subvencionado | Porcentaje de alumnos de la institución que provienen de colegios subvencionados (tanto municipales como particulares) |
-| Deserción al primer año | Porcentajes de alumnos que desertan la carrera al primer año de estudios |
-| Duración real de la carrera | Duración de la carrera en semestres |
-| Ingreso promedio al 4° año de titulación | Sueldo promedio de los egresados al 4° año de titularse |
-| Arancel anual 2011 | Arancel de la carrera el año 2011 |
 
 ## Temática a abordar
 
