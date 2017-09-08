@@ -13,7 +13,7 @@ El conjunto de datos que se utilizará de aquí en adelante fue obtenido de *Ins
 
 En particular, el *Data Set* completo consiste en los siguientes conjuntos:
 
-#### 1. Académicos
+### 1. Académicos
 
 Esta corresponde a toda la información disponible acerca de los distintos académicos distribuidos en todas las instituciones de educación superior del país, con información desde el año 2008 al año 2011.
 
@@ -47,7 +47,7 @@ Corresponde a la información de los estudiantes matriculados desde el año 2008
 | Duración estudio carrera | Duración en semestres de la carrera |
 | Colegio de procedencia | Recuento de personas que viene de colegio particular subvencionado, particular pagado y municipal |
 
-### 3. Carrera e instituciones
+### 3. Oferta académica
 
 Contiene información de las carreras e instituciones de educación superior para los años 2010 y 2011, conteniendo los siguientes campos:
 
@@ -71,6 +71,24 @@ Contiene información de las carreras e instituciones de educación superior par
 | Duración semestres | Duración de la carrera en semestres |
 | Área | Área de la carrera |
 | Acreditación carrera | Estado de acreditación de la carrera a una determinada fecha (acreditada o no acreditada). |
+
+### 4. Carrera e instituciones
+
+Contiene información de las carreras e instituciones de educación superior para el año 2011, conteniendo los siguientes campos:
+
+| Variable | Descripción|
+|:--------:|:-------------------------:|
+| Acreditación de la institución | Cantidad de años de acreditación de la institución |
+| Tipo de Institución | Centro de formación técnica, institutos profesionales o universidades |
+| Nombre institución | Nombre de la institución |
+| Área | Área de la carrera. Ej: Salud, economía, tecnología, educación, etc |
+| Carrera genérica | Nombre genérico de la carrera |
+| Nombre específico carrera | Nombre de la carrera de acuerdo a la institución |
+| % de alumnos provenientes de colegio subvencionado | Porcentaje de alumnos de la institución que provienen de colegios subvencionados (tanto municipales como particulares) |
+| Deserción al primer año | Porcentajes de alumnos que desertan la carrera al primer año de estudios |
+| Duración real de la carrera | Duración de la carrera en semestres |
+| Ingreso promedio al 4° año de titulación | Sueldo promedio de los egresados al 4° año de titularse |
+| Arancel anual 2011 | Arancel de la carrera el año 2011 |
 
 
 ## Temática a abordar
