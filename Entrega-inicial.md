@@ -108,22 +108,17 @@ Debido a la incertidumbre que aun tiene el grupo con respecto a cuáles datos se
 
 Los gráficos anteriores fueron realizando la siguiente cadena de comandos, y teniendo la base de datos de matriculados el año 2011 cargada en el data frame Matriculados2011Proceso2011:
 
-> muni <- aggregate(Municipal ~ `CLASIFICACION INSTITUCION NIVEL 0`, Matricula2010Proceso2010, FUN = sum)
+```r
+muni <- aggregate(Municipal ~ `CLASIFICACION INSTITUCION NIVEL 0`, Matricula2010Proceso2010, FUN = sum)
+part <- aggregate(`Particular Pagado` ~ `CLASIFICACION INSTITUCION NIVEL 0`, Matricula2010Proceso2010, FUN = sum)
+sub <- aggregate(`Particular Subvencionado` ~ `CLASIFICACION INSTITUCION NIVEL 0`, Matricula2010Proceso2010, FUN = sum)
+everyone <- data.frame(Clasificacion=muni$`CLASIFICACION INSTITUCION NIVEL 0`, Municipal=muni$Municipal, Particular=part$`Particular Pagado`,  Subvencionado=sub$`Particular Subvencionado`)
 
-> part <- aggregate(`Particular Pagado` ~ `CLASIFICACION INSTITUCION NIVEL 0`, Matricula2010Proceso2010, FUN = sum)
-
-> sub <- aggregate(`Particular Subvencionado` ~ `CLASIFICACION INSTITUCION NIVEL 0`, Matricula2010Proceso2010, FUN = sum)
-
-> everyone <- data.frame(Clasificacion=muni$`CLASIFICACION INSTITUCION NIVEL 0`, Municipal=muni$Municipal, Particular=part$`Particular Pagado`,  Subvencionado=sub$`Particular Subvencionado`)
-
->#Graficos de torta, varia solo el tipo de clasificacion entre "CFT", "Universidad" e "IP"
-
-> slices <- t(everyone[everyone$Clasificacion == "CFT",-1])
-
-> lbls <- colnames(everyone[,-1])
-
-> pie(slices, labels = lbls, main="Proveniencia de estudiantes a CFT")
-
+# Graficos de torta, varia solo el tipo de clasificacion entre "CFT", "Universidad" e "IP"
+slices <- t(everyone[everyone$Clasificacion == "CFT",-1])
+lbls <- colnames(everyone[,-1])
+pie(slices, labels = lbls, main="Proveniencia de estudiantes a CFT")
+```
 
 ## Temática a abordar
 
