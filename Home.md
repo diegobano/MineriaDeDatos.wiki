@@ -4,6 +4,10 @@ Esta corresponde a la wiki dedicada a mostrar los avances y resultados obtenidos
 
 Las distintas secciones de la página son:
 
-* ### [Entrega inicial](https://github.com/diegobano/MineriaDeDatos/wiki/Entrega-inicial)
+* ### [Hito 1](https://github.com/diegobano/MineriaDeDatos/wiki/Entrega-inicial)
 
     El objetivo de esta primera entrega es dar a conocer los datos que se utilizarán en el desarrollo del proyecto y comenzar a establecer qué se espera lograr con el mismo.
+
+* ### [Hito 2](https://github.com/diegobano/MineriaDeDatos/wiki/Hito-2)
+
+    El objetivo de la segunda estrega corresponde a realizar un resumen del proyecto y presentar el estado de avance del mismo, pudiendo visualizar de mejor manera la exploración de datos del proyecto y los distintos métodos de exploración analizados hasta el momento.
