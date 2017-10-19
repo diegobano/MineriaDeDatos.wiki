@@ -8,3 +8,11 @@ Otro objetivo planteado es verificar si existen grandes desigualdades o diferenc
 
 ### Datos
 
+Para esta entrega se optó por modificar las bases de datos planeadas para el hito 1, debido a que estas estaban incompletas y presentaban datos en los cuales ciertos intervalos de sueldos presentaban traslapes entre grupos y estaban confusas. Es por esto que para la presente entrega se utilizaron las bases de datos de "Carreras e instituciones 2017" y "Empleabilidad e ingresos 2017", ambas extraídas del sitio mifuturo.cl y adjuntas en https://github.com/diegobano/MineriaDeDatos/
+
+La base de datos carrera e instituciones 2017 tiene aproximadamente 10000 filas y 36 columnas que presentan información de las distintas carreras dictadas en Chile, especificando la región en la cual se dictan las distintas carreras y las sedes de las Universidades, separadas entre si. Además, la base de datos presenta información relevante de las distintas instituciones, así como el área de la carrera que se imparte, el arancel anual de la carrera, la duración formal en semestres, la matrícula total femenina y masculina, junto a el porcentaje de alumnos provenientes de los distintos establecimientos. En las siguientes figuras se presentan ejemplos de los distintos items presentes en la base de datos de carreras e instituciones:
+
+
+
+
+
