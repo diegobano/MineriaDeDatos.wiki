@@ -14,10 +14,15 @@ Para esta entrega se optó por modificar las bases de datos planeadas para el hi
 
 La base de datos carrera e instituciones 2017 tiene aproximadamente 10000 filas y 36 columnas que presentan información de las distintas carreras dictadas en Chile, especificando la región en la cual se dictan las distintas carreras y las sedes de las Universidades, separadas entre si. Además, la base de datos presenta información relevante de las distintas instituciones, así como el área de la carrera que se imparte, el arancel anual de la carrera, la duración formal en semestres, la matrícula total femenina y masculina, junto a el porcentaje de alumnos provenientes de los distintos establecimientos. En las siguientes figuras se presentan ejemplos de los distintos items presentes en la base de datos de carreras e instituciones:
 
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/carreras1.png)
 
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/carreras2.png)
 
 Por otro lado, la base de datos de empleabilidad e ingresos 2017 presenta información de las carreras dictadas en Chile por las distintas instituciones, sin embargo no hace distinción entre las regiones en las cuales se dicta la carrera o la sede en la cual es dictada, es decir, agrupa las carreras por nombre de la institución y nombre de la carrera. Además, presenta información como la cantidad de años de acreditación de las carreras, la duración real de las carreras (en semestres), la empleabilidad al primer año, el arancel anual al año 2016 y más importante para nuestros objetivos, el ingreso promedio al cuarto año de titulación. Es por esto que estos datos nos serán útiles para tener información del ingreso promedio de las carreras y así poder ver que factores están fuertemente correlacionados con este ingreso.
 
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/empleabilidadingresos1.png)
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/empleabilidadingresos2.png)
 
 ### Limpieza y preprocesamiento
 Debido a que existen datos faltantes dentro de las bases de datos, columnas que no aportan información para nuestros propósitos, columnas redundantes y debido a que hay que unir ambas bases de datos a través de un merge, es necesario realizar una limpieza y un preprocesamiento a los datos.
