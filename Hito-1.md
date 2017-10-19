@@ -100,11 +100,11 @@ Contiene información de las carreras e instituciones de educación superior par
 
 Debido a la incertidumbre que aun tiene el grupo con respecto a cuáles datos serán o no útiles para el proyecto a realizar, se realizaron mientras algunos gráficos con los datos de matrícula, como se puede observar en las imágenes a continuación:
 
-![Proveniencia de estudiantes a Universidades](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/uni.png?raw=true)
+![Proveniencia de estudiantes a Universidades](https://github.com/diegobano/MineriaDeDatos/blob/master/images/uni.png?raw=true)
 
-![Proveniencia de estudiantes a CFT](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/CFT.png?raw=true)
+![Proveniencia de estudiantes a CFT](https://github.com/diegobano/MineriaDeDatos/blob/master/images/CFT.png?raw=true)
 
-![Proveniencia de estudiantes a IP](https://github.com/diegobano/MineriaDeDatos/blob/master/superior/Bases%20de%20datos/ip.png?raw=true)
+![Proveniencia de estudiantes a IP](https://github.com/diegobano/MineriaDeDatos/blob/master/images/ip.png?raw=true)
 
 Los gráficos anteriores fueron realizando la siguiente cadena de comandos, y teniendo la base de datos de matriculados el año 2011 cargada en el data frame Matriculados2011Proceso2011:
 
