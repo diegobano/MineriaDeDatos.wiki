@@ -8,7 +8,7 @@ En segundo lugar se busca encontrar correlaciones entre distintas variables de l
 
 Otro objetivo planteado es verificar si existen grandes desigualdades o diferencias entre los grupos de carreras en Chile, y para esto se pretende realizar un análisis de clustering en las carreras.
 
-### Datos
+### Bases de Datos
 
 Para esta entrega se optó por modificar las bases de datos planeadas para el hito 1, debido a que estas estaban incompletas y presentaban datos en los cuales ciertos intervalos de sueldos presentaban traslapes entre grupos y estaban confusas. Es por esto que para la presente entrega se utilizaron las bases de datos de "Carreras e instituciones 2017" y "Empleabilidad e ingresos 2017", ambas extraídas del sitio mifuturo.cl y adjuntas en https://github.com/diegobano/MineriaDeDatos/tree/master/superior/Bases%20de%20datos
 
@@ -17,4 +17,8 @@ La base de datos carrera e instituciones 2017 tiene aproximadamente 10000 filas 
 
 
 Por otro lado, la base de datos de empleabilidad e ingresos 2017 presenta información de las carreras dictadas en Chile por las distintas instituciones, sin embargo no hace distinción entre las regiones en las cuales se dicta la carrera o la sede en la cual es dictada, es decir, agrupa las carreras por nombre de la institución y nombre de la carrera. Además, presenta información como la cantidad de años de acreditación de las carreras, la duración real de las carreras (en semestres), la empleabilidad al primer año, el arancel anual al año 2016 y más importante para nuestros objetivos, el ingreso promedio al cuarto año de titulación. Es por esto que estos datos nos serán útiles para tener información del ingreso promedio de las carreras y así poder ver que factores están fuertemente correlacionados con este ingreso.
+
+
+### Limpieza y preprocesamiento
+Debido a que existen datos faltantes dentro de las bases de datos, columnas que no aportan información para nuestros propósitos, columnas redundantes y debido a que hay que unir ambas bases de datos a través de un merge, es necesario realizar una limpieza y un preprocesamiento a los datos.
 
