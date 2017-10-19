@@ -3,7 +3,9 @@
 El proyecto desarrollado consiste en un análisis y estudio de datos de educación superior chilena, la cual abarca tanto Universidades como Institutos Profesionales y Centros de Formación Técnica a lo largo del país.
 
 El objetivo del proyecto consiste en primero, estudiar sesgos de género y colegios de procedencia respecto a las carreras. 
-En segundo lugar se busca encontrar correlaciones entre distintas variables de las instituciones (así como el tipo de establecimiento, el área del mismo, costo del arancel, etc.) y el sueldo promedio que consiguen los estudiantes egresados de estas carreras.
+
+En segundo lugar se busca encontrar correlaciones entre distintas variables de las instituciones (así como el tipo de establecimiento, el área del mismo, costo del arancel, etc.) y el sueldo promedio que consiguen los estudiantes egresados de estas carreras; es de gran utilidad conocer estas correlaciones, debido a que nos dan un indicio de que elementos de una institución de educación superior pueden implicar mayores o menores sueldos, sin embargo, se debe ser cuidadoso con este punto, ya que correlación no implica causalidad, por lo que este estudio solo serviría para plantear la hipótesis de que factores influyen en el sueldo.
+
 Otro objetivo planteado es verificar si existen grandes desigualdades o diferencias entre los grupos de carreras en Chile, y para esto se pretende realizar un análisis de clustering en las carreras.
 
 ### Datos
@@ -14,5 +16,5 @@ La base de datos carrera e instituciones 2017 tiene aproximadamente 10000 filas 
 
 
 
-
+Por otro lado, la base de datos de empleabilidad e ingresos 2017 presenta información de las carreras dictadas en Chile por las distintas instituciones, sin embargo no hace distinción entre las regiones en las cuales se dicta la carrera o la sede en la cual es dictada, es decir, agrupa las carreras por nombre de la institución y nombre de la carrera. Además, presenta información como la cantidad de años de acreditación de las carreras, la duración real de las carreras (en semestres), la empleabilidad al primer año, el arancel anual al año 2016 y más importante para nuestros objetivos, el ingreso promedio al cuarto año de titulación. Es por esto que estos datos nos serán útiles para tener información del ingreso promedio de las carreras y así poder ver que factores están fuertemente correlacionados con este ingreso.
 
