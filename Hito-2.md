@@ -107,4 +107,7 @@ print(cross_val_score(clf, X, y, cv=5))
 >>> array([ 0.96052632,  0.96688742,  0.98      ,  0.98630137,  0.95862069])
 ```
 
-Se concluye que el clasificador logró un accuracy de 0.971, lo cual es bastante alto, y nos indica que es posible encontrar el sueldo promedio al cuarto año de titulación a partir del resto de las variables.
+Se concluye que el clasificador logró un accuracy de 0.971, lo cual es bastante alto, y nos indica que es posible encontrar el sueldo promedio al cuarto año de titulación a partir del resto de las variables. Además se presenta en la siguiente figura un esquema del árbol de decisión implementado:
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Decision%20Tree.png)
+
