@@ -1,1 +1,1 @@
-CC5206 - Introducción a la Minería de datos
+CC5206 - Introducción a la Minería de datos. Proyecto educación superior.
