@@ -117,3 +117,12 @@ Por otro lado, como parte de la aplicación de técnicas de minería de datos se
 
 Esto nos dice que dentro de la educación superior existen tres grupos claramente marcados, como hipótesis iniciales se señalan que estos grupos pueden corresponder a Universidades-CFT-IP o bien a Universidades privadas-Universidades del CRUSH-CFT's e IP's, sin embargo se debe hacer una exploración más en detalle de cada cluster.
 
+### Conclusiones y planificación futura
+
+Como conclusiones respecto a los avances del trabajo se establece que el trabajo va encaminado en una buena dirección, debido a que en general la base de datos utilizada es bastante completa y los métodos de minería de datos utilizados hasta el momento, ya sea de clasificación como de clustering han presentado en general buenos resultados, pudiendo predecir el sueldo promedio de las carreras al cuarto año de titulación a partir de otros datos como arancel anual, acreditación de las carreras, área de la carrera, etc. con un accuracy de 0.971, lo cual es considerablemente alto.
+
+Como trabajo futuro se recalca la necesidad de explorar e interpretar nuestros resultados con un nivel de detalle mayor, para relacionar los resultados de los distintos métodos y darles un nivel de significancia relacionado con el contexto con el cual se trabaja, es decir, con los datos de la educación superior.
+
+Para analizar como afectan los distintos features utilizados en nuestra función objetivo, que es el sueldo al cuarto año de titulación, se pretende entrenar varios clasificadores de las mismas características del clasificador utilizado, pero en cada uno de los clasificadores eliminar uno de los features, de modo de ver como afecta la eliminación de este feature a la determinación de la función objetivo, así, si al eliminar un feature el accuracy de clasificación baja drásticamente entonces se puede concluir que esa característica tiene una gran significancia en la determinación del sueldo promedio al cuarto año. 
+
+Por último se pretenden utilizar otras técnicas de clustering para poder analizar de mejor manera las divisiones formadas en los clusters, así como cluster jerárquico aglomerativo o self organizative maps. Esto con el fin de poder entender mejor el comportamiento de los datos en la educación superior.
