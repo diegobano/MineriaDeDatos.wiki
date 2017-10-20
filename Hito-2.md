@@ -30,7 +30,6 @@ Debido a que información faltantes dentro de las bases de datos, columnas que n
 
 En primer lugar, se eliminaron todas las columnas que fueran redundantes a través de los dos sets de datos, dejando así las siguientes columnas en el set de datos final:
 
-
 ||||
 |:--------:|:--------:|:--------:|
 | Tipo de institución | Área | Acreditación de la institución (datos al 5 de diciembre de 2016) | 
@@ -73,22 +72,36 @@ Lo anterior, entonces, daba por terminada la limpieza y preprocesamiento de dato
 
 Luego de hacer la unión de ambos conjuntos de datos como un inner join entre nombre de carrera y nombre de institución (columnas en común entre las dos tablas), dejando al rededor de 800 observaciones finales, se pudo seguir con la exploración de los datos de una manera más profunda a lo realizado anteriormente y a los primeros intentos de clasificación y agrupamiento de los mismos.
 
+El código utilizado para realizar todo esto se puede ver en [el siguiente link](https://github.com/diegobano/MineriaDeDatos/blob/master/MD.ipynb)
+
 ### Exploración de datos
 
-La exploración de los datos se hizo utilizando el software Tableau para observar diversas relaciones interesantes que podrían existir entre las variables estudiadas. En primer lugar se realizó un histograma de los años de acreditación promedio para cada área de la educación, separada entre los tres tipos de instituciones, para poder identificar sesgos que podrían haber existido previo a la limpieza y pre procesamiento o producto de esta.
+La exploración de los datos se hizo utilizando el software Tableau para observar diversas relaciones interesantes que podrían existir entre las variables estudiadas. En primer lugar se realizó un histograma de la cantidad de matriculados de cada género por cada área y otro de los años de acreditación promedio, separada entre los tres tipos de instituciones, para poder identificar sesgos que podrían haber existido previo a la limpieza y pre procesamiento o producto de esta.
 
-// INSERTAR GRAFICO DE ACREDITACION POR AREA
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Matricula%20v%20Area.png)
 
-Tal como se puede observar, es claro que se generaron diferencias entre las distintas áreas, ya sea debido a que existía un sesgo inicial en los datos,  o porque se eliminaron muchos representantes de alguna de estas. Un ejemplo claro de esto es el área de humanidades, puesto que solo tiene observaciones de universidades, siendo inexistente en IPs y CFT.
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Acreditacion%20v%20Tipo%20Institucion.png)
+
+Tal como se puede observar, es claro que se generaron diferencias entre las distintas áreas, ya sea debido a que existía un sesgo inicial en los datos,  o porque se eliminaron muchos representantes de alguna de estas. Esto se observa en la increíble diferencia entre la cantidad de matriculados en carreras del área de tecnología y el área de humanidades y en el hecho de que esta última solo posee observaciones de universidades, siendo inexistente en IPs y CFT.
 
 Posterior a esto, se generaron gráficos de dispersión entre las distintas variables existentes, agrupando los datos por área de la educación para poder analizar relaciones binarias entre estas y usarlas como futuras referencias durante el desarrollo del trabajo.
 
-// INSERTAR SCATTERPLOTS
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Scatter-matrix.png)
 
 Dentro de estos, se pueden rescatar algunas como la relación una correlación positiva entre el monto de arancel y los ingresos al cuarto año de titulación, el cuál se puede observar de manera más detallada en la figura a continuación.
 
-// INSERTAR SCATTERPLOT DE ARANCEL/INGRESOS
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Arancel%20v%20Ingreso.png)
 
 ### Experimentación
 
-Como un primer intento de experimentación se decidió crear un clasificador simple que tomara todas las variables en consideración para así obtener resultados preliminares de su desempeño.
+Como un primer intento de experimentación se decidió crear un clasificador simple que tomara todas las variables en consideración para así obtener resultados preliminares de su desempeño. Para esto, se creó un Decision Tree Classiffier y se le entregaron los datos preprocesados como conjunto de entrenamiento y los datos de ingreso al cuarto año como las clases que se querían clasificar.
+
+Utilizando la función *cross_val_score* de la librería *sklearn* se entrenó el clasificador con un 5-fold obteniendo buenos resultados, tal como se muestra a continuación:
+
+```python
+clf = tree.DecisionTreeClassifier()
+print(cross_val_score(clf, X, y, cv=5))
+
+>>> array([ 0.96052632,  0.96688742,  0.98      ,  0.98630137,  0.95862069])
+```
+
