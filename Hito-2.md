@@ -107,7 +107,13 @@ print(cross_val_score(clf, X, y, cv=5))
 >>> array([ 0.96052632,  0.96688742,  0.98      ,  0.98630137,  0.95862069])
 ```
 
-Se concluye que el clasificador logró un accuracy de 0.971, lo cual es bastante alto, y nos indica que es posible encontrar el sueldo promedio al cuarto año de titulación a partir del resto de las variables. Además se presenta en la siguiente figura un esquema del árbol de decisión implementado:
+Se concluye que el clasificador logró un accuracy de 0.971, lo cual es bastante alto, y nos indica que es posible encontrar el sueldo promedio al cuarto año de titulación a partir del resto de las variables. Además se presenta en la siguiente figura un esquema del árbol de decisión implementado, sin embargo, falta realizar un análisis más exhaustivo del mismo. Para visualizar mejor la figura se debe acercar la página.
 
 ![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Decision%20Tree.png)
+
+Por otro lado, como parte de la aplicación de técnicas de minería de datos se aplicó la técnica de clustering "k-means" al conjunto de features anteriormente mencionados, para comprobar si se pueden agrupar las carreras en ciertos grupos más grandes o característicos; para determinar el número de clusters se utilizó el método del codo, concluyendo que el número de clusters a implementar es de 3, como se ve en la figura a continuación.
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Elbow%20Method.png)
+
+Esto nos dice que dentro de la educación superior existen tres grupos claramente marcados, como hipótesis iniciales se señalan que estos grupos pueden corresponder a Universidades-CFT-IP o bien a Universidades privadas-Universidades del CRUSH-CFT's e IP's, sin embargo se debe hacer una exploración más en detalle de cada cluster.
 
