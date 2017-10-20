@@ -79,4 +79,7 @@ La exploración de los datos se hizo utilizando el software Tableau para observa
 
 // INSERTAR GRAFICO DE ACREDITACION POR AREA
 
-Tal como se puede observar, es claro que se generaron diferencias entre las distintas áreas y 
+Tal como se puede observar, es claro que se generaron diferencias entre las distintas áreas, ya sea debido a que existía un sesgo inicial en los datos,  o porque se eliminaron muchos representantes de alguna de estas. Un ejemplo claro de esto es el área de humanidades, puesto que solo tiene observaciones de universidades, siendo inexistente en IPs y CFT.
+
+Posterior a esto, se generaron gráficos de dispersión entre las distintas variables existentes, agrupando los datos por área de la educación para poder analizar relaciones binarias entre estas y usarlas como futuras referencias durante el desarrollo del trabajo.
+
