@@ -96,9 +96,9 @@ Dentro de estos, se pueden rescatar algunas como una correlación positiva entre
 
 ### Experimentación
 
-Como un primer intento de experimentación se decidió crear un clasificador simple que tomara todas las variables en consideración para así obtener resultados preliminares de su desempeño. Para esto, se creó un Decision Tree Classiffier y se le entregaron los datos preprocesados como conjunto de entrenamiento y los datos de ingreso al cuarto año como las clases que se querían clasificar.
+Como un primer acercamiento a aplicar técnicas de minería de datos, se decidió crear un clasificador simple que tomara todas las variables en consideración para así obtener resultados preliminares de su desempeño, recordando que uno de los objetivos del proyecto es verificar el como depende el ingreso promedio al cuarto año de titulación con respecto a las otras variables de la institución. Para esto, se creó un Decision Tree Classiffier, debido a que su interpretación es más sencilla a la de otros clasificadores, y se le entregaron los datos preprocesados como features del clasificador y los datos de ingreso al cuarto año como las clases que se querían clasificar.
 
-Utilizando la función *cross_val_score* de la librería *sklearn* se entrenó el clasificador con un 5-fold obteniendo buenos resultados, tal como se muestra a continuación:
+Utilizando la función *cross_val_score* de la librería *sklearn* se entrenó el clasificador con un 5-fold cross validation, obteniendo buenos resultados, tal como se muestra a continuación:
 
 ```python
 clf = tree.DecisionTreeClassifier()
@@ -107,3 +107,4 @@ print(cross_val_score(clf, X, y, cv=5))
 >>> array([ 0.96052632,  0.96688742,  0.98      ,  0.98630137,  0.95862069])
 ```
 
+Se concluye que el clasificador logró un accuracy de 0.971, lo cual es bastante alto, y nos indica que es posible encontrar el sueldo promedio al cuarto año de titulación a partir del resto de las variables.
