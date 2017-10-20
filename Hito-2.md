@@ -83,3 +83,12 @@ Tal como se puede observar, es claro que se generaron diferencias entre las dist
 
 Posterior a esto, se generaron gráficos de dispersión entre las distintas variables existentes, agrupando los datos por área de la educación para poder analizar relaciones binarias entre estas y usarlas como futuras referencias durante el desarrollo del trabajo.
 
+// INSERTAR SCATTERPLOTS
+
+Dentro de estos, se pueden rescatar algunas como la relación una correlación positiva entre el monto de arancel y los ingresos al cuarto año de titulación, el cuál se puede observar de manera más detallada en la figura a continuación.
+
+// INSERTAR SCATTERPLOT DE ARANCEL/INGRESOS
+
+### Experimentación
+
+Como un primer intento de experimentación se decidió crear un clasificador simple que tomara todas las variables en consideración para así obtener resultados preliminares de su desempeño.
