@@ -126,3 +126,16 @@ Como trabajo futuro se recalca la necesidad de explorar e interpretar nuestros r
 Para analizar como afectan los distintos features utilizados en nuestra función objetivo, que es el sueldo al cuarto año de titulación, se pretende entrenar varios clasificadores de las mismas características del clasificador utilizado, pero en cada uno de los clasificadores eliminar uno de los features, de modo de ver como afecta la eliminación de este feature a la determinación de la función objetivo, así, si al eliminar un feature el accuracy de clasificación baja drásticamente entonces se puede concluir que esa característica tiene una gran significancia en la determinación del sueldo promedio al cuarto año. 
 
 Por último se pretenden utilizar otras técnicas de clustering para poder analizar de mejor manera las divisiones formadas en los clusters, así como cluster jerárquico aglomerativo o self organizative maps. Esto con el fin de poder entender mejor el comportamiento de los datos en la educación superior.
+
+###Comentarios generales y comentarios de otros grupos
+
+Respecto al feedback recibido del resto de los grupos se menciona a continuación el como se tomaron en cuenta en el desarrollo de esta parte del proyecto:
+
+*Existían algunas dificultades en la comprensión del objetivo del proyecto y en como se pretende abordar este objetivo, por lo que para este hito se deja expresado de mejor manera el objetivo del proyecto y la metodología propuesta para abordarlo.
+
+*Faltó explicar mucho más en detalle la exploración de datos realizada, fue por esto que para la presente entrega se dio un énfasis mayor en este punto, mostrando histogramas de la distribución de los datos y gráficos de dispersión para mostrar ciertos fenómenos.
+
+*Con respecto a la calidad general de la presentación se recalcó la falta de trabajo en equipo, fue por esto que para esta presentación se realizó una distribución de la presentación para presentar los tres y mostrar de mejor manera el compromiso con el proyecto.
+
+*En general los comentarios expuestos por nuestros compañeros respecto a la presentación radicaban más que nada en la forma de presentar los datos, por lo cual se dio un énfasis mayor en este punto.
+
