@@ -11,3 +11,7 @@ Las distintas secciones de la página son:
 * ### [Hito 2](https://github.com/diegobano/MineriaDeDatos/wiki/Hito-2)
 
     El objetivo de la segunda estrega corresponde a realizar un resumen del proyecto y presentar el estado de avance del mismo, pudiendo visualizar de mejor manera la exploración de datos del proyecto y los distintos métodos de exploración analizados hasta el momento.
+
+* ### [Hito 3](https://github.com/diegobano/MineriaDeDatos/wiki/Hito-3)
+
+    En esta entrega final, se explican nuevamente las hipótesis y un resumen del proyecto realizado, junto con algunos experimentos para validar dichas hipótesis.
