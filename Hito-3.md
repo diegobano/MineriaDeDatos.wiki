@@ -81,6 +81,14 @@ La sección de experimentación y minería de datos será dividida en dos subsec
 
 ### Importancia de las características en la empleabilidad e ingresos
 
+Como se mencionó con anterioridad, uno de los objetivos del proyecto es analizar como influyen las distintas características de las instituciones a la hora de determinar la empleabilidad y los ingresos de las mismas. Para esto se analizaran dos métodos, el primero es analizando la importancia de las características mediante un clasificador Random Forest y el segundo es analizando la información mutua existente entre las distintas características y la variable objetivo. Para ello es importante primero revisar estos conceptos.
+
+Random forest es un método de clasificación o regresión basado en árboles de decisión. El método consiste en entrenar distintos árboles de decisión en paralelo para predecir la variable objetivo, pero utilizando en cada árbol un subconjunto aleatorio con reemplazo de las muestras del dataset y un subconjunto del vector de características, lo cual obliga a que existan diferencias entre cada uno de los árboles; la decisión finalmente se toma por votación en caso de problemas de clasificación y por promediación en caso de regresión. Los árboles de decisión son clasificadores que toman las decisiones de manera de disminuir la incertidumbre de la variable objetivo al tomar la decisión, es decir, son clasificadores basados en la entropía. Es así como el método random forest, al entrenar muchos de estos árboles en paralelo es capaz de analizar el impacto de las distintas características en la variable objetivo basado en las apariciones de las características en los distintos árboles entrenados.
+
+El criterio de información mutua es similar a random forest, ya que indica que tan determinada esta una característica cuando tenemos el conocimiento de otra, esto a través de criterios de entropía. Es así como se puede analizar para cada una de las características, que tan determinada se encuentra la variable objetivo cuando tenemos el conocimiento de la característica. El problema de este criterio es que nos sirve para variables discretas, por lo que solo se utiliza para la determinación del sueldo promedio al cuarto año, ya que esta variable se encuentra agrupada.
+
+
+
 ### Clustering de los datos
 
 ## Análisis
