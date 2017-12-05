@@ -95,6 +95,10 @@ El criterio de información mutua es similar a random forest, ya que indica que 
 
 ### Clustering de los datos
 
+El segundo objetivo del proyecto corresponde a caracterizar y agrupar los datos de una mejor manera, para presentar un mejor entendimiento de los mismos; para esto se propone realizar clustering de los datos mediante dos técnicas, la primera corresponde a la clásica técnica de clustering k-means, mientras que la segunda corresponde al método de clustering jerárquico aglomerativo.
+
+Para el método k-means se propone realizar la determinación del número óptimo de clusters mediante el método del codo, consistente en graficar la función objetivo vs el número de clusters realizados, presentando los siguientes resultados:
+
 
 
 ## Análisis
