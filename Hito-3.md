@@ -34,13 +34,12 @@ En primer lugar, se eliminaron todas las columnas que fueran redundantes a trav�
 |:--------:|:--------:|:--------:|
 | Tipo de institución | Área | Acreditación de la institución (datos al 5 de diciembre de 2016) | 
 | Porcentaje de alumnos de establecimientos subvencionados | Retención 1er ano | Duración real (semestres) |
-| Empleabilidad al 1er año | Ingreso promedio al 4° año de titulación | Nombre carrera genérica | 
+| Empleabilidad al 1er año | Promedio NEM 2016 de matrícula 2016 | Nombre carrera genérica | 
 | Ingreso promedio al 4° año | Arancel anual 2017 | Costo de titulación |
 | Duración formal  | Nivel carrera | Matricula 1er año femenina 2016 |
 | Matricula 1er año masculina 2016 | Matricula 1er año 2016 | Municipal |
 | Particular subvencionado | Particular pagado | Titulación femenina 2015 |
 | Titulación masculina 2015 | Titulación total 2015 | Promedio PSU 2016 de matricula 1er año 2016 |
-| Promedio NEM 2016 de matrícula 2016 | | |
 
 Aquellas columnas que no se repetían entre los dos conjuntos de datos pero que fueron eliminadas de todas maneras se consideró que no entregaban información útil para el análisis que se quería realizar (como el código de la carrera) o que entregaban información redundante o innecesaria (como los matriculados totales en vez de solo los de primer año).
 
