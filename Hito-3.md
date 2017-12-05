@@ -78,6 +78,12 @@ El código utilizado para realizar todo esto se puede ver en [el siguiente link]
 
 ## Experimentación y minería de datos
 
+La sección de experimentación y minería de datos será dividida en dos subsecciones, la primera se enfocará a verificar la importancia de los distintos atributos de las carreras en la empleabilidad e ingresos de las mismas, mientras que la segunda se enfocará al clustering de los datos junto a las distintas técnicas utilizadas para el mismo.
+
+### Importancia de las características en la empleabilidad e ingresos
+
+### Clustering de los datos
+
 ## Análisis
 
 ## Trabajo futuro
