@@ -8,6 +8,12 @@ Como parte de los objetivos se proponen analizar la incidencia de distintas vari
 
 ## Datos: bases de datos y preprocesamiento
 
+Como se mencionó en la sección anterior las bases de datos utilizadas son dos, ambas extraídas del portal mifuturo.cl, el cual contiene información de la educación en Chile en los distintos niveles en que se imparte.
+
+La primera base de datos corresponde al dataset de **carreras e instituciones 2017**, el cual cuenta con información respecto a las carreras de educación superior impartidas en Chile, presentando items como el nombre de la carrera, el nombre de la institución que la imparte, el tipo de institución, el área del conocimiento de la carrera, el arancel anual, la cantidad de matriculados (tanto hombres como mujeres), la procedencia de los matriculados, etc.
+
+El segundo dataset corresponde al dataset de **Empleabilidad e Ingresos 2017**, el cual tiene datos del nombre de la carrera junto al nombre y tipo de institución que la imparte, el área del conocimiento, la acreditación y los datos más interesantes para el proyecto, que corresponden a la **Empleabilidad al primer año de titulación** y el **Ingreso promedio al cuarto año de titulación**.
+
 ## Experimentación y minería de datos
 
 ## Análisis
