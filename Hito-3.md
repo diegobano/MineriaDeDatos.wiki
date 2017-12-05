@@ -8,11 +8,73 @@ Como parte de los objetivos se proponen analizar la incidencia de distintas vari
 
 ## Datos: bases de datos y preprocesamiento
 
-Como se mencionó en la sección anterior las bases de datos utilizadas son dos, ambas extraídas del portal mifuturo.cl, el cual contiene información de la educación en Chile en los distintos niveles en que se imparte.
+### Bases de Datos
 
-La primera base de datos corresponde al dataset de **carreras e instituciones 2017**, el cual cuenta con información respecto a las carreras de educación superior impartidas en Chile, presentando items como el nombre de la carrera, el nombre de la institución que la imparte, el tipo de institución, el área del conocimiento de la carrera, el arancel anual, la cantidad de matriculados (tanto hombres como mujeres), la procedencia de los matriculados, etc.
+Se utilizaron las bases de datos de "Carreras e instituciones 2017" y "Empleabilidad e ingresos 2017", ambas extraídas del sitio mifuturo.cl y adjuntas en https://github.com/diegobano/MineriaDeDatos/tree/master/superior/Bases%20de%20datos
 
-El segundo dataset corresponde al dataset de **Empleabilidad e Ingresos 2017**, el cual tiene datos del nombre de la carrera junto al nombre y tipo de institución que la imparte, el área del conocimiento, la acreditación y los datos más interesantes para el proyecto, que corresponden a la **Empleabilidad al primer año de titulación** y el **Ingreso promedio al cuarto año de titulación**.
+La base de datos carrera e instituciones 2017 tiene aproximadamente 10000 filas y 36 columnas que presentan información de las distintas carreras dictadas en Chile, especificando la región en la cual se dictan las distintas carreras y las sedes de las Universidades, separadas entre si. Además, la base de datos presenta información relevante de las distintas instituciones, así como el área de la carrera que se imparte, el arancel anual de la carrera, la duración formal en semestres, la matrícula total femenina y masculina, junto a el porcentaje de alumnos provenientes de los distintos establecimientos. En las siguientes figuras se presentan ejemplos de los distintos items presentes en la base de datos de carreras e instituciones:
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/carreras1.png)
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/carreras2.png)
+
+Por otro lado, la base de datos de empleabilidad e ingresos 2017 presenta información de las carreras dictadas en Chile por las distintas instituciones, sin embargo no hace distinción entre las regiones en las cuales se dicta la carrera o la sede en la cual es dictada, es decir, agrupa las carreras por nombre de la institución y nombre de la carrera. Además, presenta información como la cantidad de años de acreditación de las carreras, la duración real de las carreras (en semestres), la empleabilidad al primer año, el arancel anual al año 2016 y más importante para nuestros objetivos, el ingreso promedio al cuarto año de titulación. Es por esto que estos datos nos serán útiles para tener información del ingreso promedio de las carreras y así poder ver que factores están fuertemente correlacionados con este ingreso.
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/empleabilidadingresos1.png)
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/empleabilidadingresos2.png)
+
+### Limpieza y preprocesamiento de los datos
+
+Debido a que información faltantes dentro de las bases de datos, columnas que no aportan información para nuestros propósitos, columnas redundantes y debido a que hay que unir ambas bases de datos a través de un merge, se hizo necesario el realizar una limpieza y un preprocesamiento a los datos.
+
+En primer lugar, se eliminaron todas las columnas que fueran redundantes a través de los dos sets de datos, dejando así las siguientes columnas en el set de datos final:
+
+||||
+|:--------:|:--------:|:--------:|
+| Tipo de institución | Área | Acreditación de la institución (datos al 5 de diciembre de 2016) | 
+| Porcentaje de alumnos de establecimientos subvencionados | Retención 1er ano | Duración real (semestres) |
+| Empleabilidad al 1er año | Ingreso promedio al 4° año de titulación | Nombre carrera genérica | 
+| Ingreso promedio al 4° año | Arancel anual 2017 | Costo de titulación |
+| Duración formal  | Nivel carrera | Matricula 1er año femenina 2016 |
+| Matricula 1er año masculina 2016 | Matricula 1er año 2016 | Municipal |
+| Particular subvencionado | Particular pagado | Titulación femenina 2015 |
+| Titulación masculina 2015 | Titulación total 2015 | Promedio PSU 2016 de matricula 1er año 2016 |
+| Promedio NEM 2016 de matrícula 2016 | | |
+
+Aquellas columnas que no se repetían entre los dos conjuntos de datos pero que fueron eliminadas de todas maneras se consideró que no entregaban información útil para el análisis que se quería realizar (como el código de la carrera) o que entregaban información redundante o innecesaria (como los matriculados totales en vez de solo los de primer año).
+
+Una vez que se eliminaron las columnas que no iban a ser utilizadas se procedió a hacer una limpieza de los datos. Para esto, primero se transformaron todos los valores del tipo "s/i" o "N/A" a el valor numérico 0, ya que en las columnas que poseían este tipo de valores, como Matriculados, Municipal, Particular pagado y Particular Subvencionado, hacía sentido tener valores 0 para las observaciones sin información.
+
+Con los valores inválidos ya transformados, se borraron todas las observaciones de carreras cuya cantidad de matriculados total fuera de 0 personas, debido a que estas representaban carreras "fantasma" o que no tenían ningún alumno en ellas y se consideró que su información podía inducir errores al clasificar u obtener información más compleja en el futuro. Posterior a esto, también se eliminaron las observaciones que no tuvieran información acerca del ingreso al cuarto año de titulación, ya que esta era la variable objetivo que se quería analizar y los elementos que no tuvieran este dato no se podían clasificar ni analizar correctamente.
+
+Por último, se transformaron las columnas de valores no numéricos a clases numéricas con valores entre 0 y la cantidad de posibilidades menos 1 a excepción de la columna acreditación, la cual simplemente se dejó con sus años de acreditación como la clase. Junto con lo anterior, se dividió la columna de ingresos al cuarto año en 8 rangos equidistantes entre $350000 y $2600000 para así poder clasificar en clases un poco más grandes y evitar tener pocos datos para cada uno de los valores que habían anteriormente.
+
+Lo anterior, entonces, daba por terminada la limpieza y preprocesamiento de datos, sin embargo, aun hacía falta unir ambos conjuntos de información. Con esto en mente, se observó que la tabla de datos de empleabilidad era mucho más reducida que la de carreras -1600 vs 10000 observaciones aproximadamente-, ya que los datos de empleabilidad consideraban una sola observación por cada par nombre carrera/institución, mientras que en la tabla de carreras, estas podían estar además divididos entre distintas sedes y jornadas de estudio. 
+
+Para solucionar este problema, se agruparon los datos del conjunto de datos de carreras según nombre de la carrera y nombre de la institución y se calculó el valor de cada una de las columnas restantes con las operaciones descritas a continuación:
+
+| Variable | Función aplicada |
+|:--------:|:--------:|
+|'arancel_anual_2017' | np.mean |
+|'costo_de_titulacion' | np.mean |
+|'duracion_formal' | np.mean |
+|'matricula_1er_ano__femenina_2016' | np.sum |
+|'matricula_1er_ano_masculina_2016' | np.sum |
+|'matricula_1er_ano_2016' | np.sum |
+|'titulacion_femenina_2015' | np.sum |
+|'titulacion_masculina_2015' | np.sum |
+|'titulacion_total_2015' | np.sum |
+|'municipal' | np.mean |
+|'particular_subvencionado' | np.mean |
+|'particular_pagado' | np.mean |
+|'promedio_psu_2016_de_matricula_1er_ano_2016' | np.mean |
+|'promedio_nem_2016_de_matricula_2016' | np.mean |
+|'nivel_carrera' | np.mean |
+
+Luego de hacer la unión de ambos conjuntos de datos como un inner join entre nombre de carrera y nombre de institución (columnas en común entre las dos tablas), dejando al rededor de 800 observaciones finales, se pudo seguir con la exploración de los datos de una manera más profunda a lo realizado anteriormente y a los primeros intentos de clasificación y agrupamiento de los mismos.
+
+El código utilizado para realizar todo esto se puede ver en [el siguiente link](https://github.com/diegobano/MineriaDeDatos/blob/master/MD.ipynb)
 
 ## Experimentación y minería de datos
 
