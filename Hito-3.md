@@ -87,9 +87,15 @@ Random forest es un método de clasificación o regresión basado en árboles de
 
 El criterio de información mutua es similar a random forest, ya que indica que tan determinada esta una característica cuando tenemos el conocimiento de otra, esto a través de criterios de entropía. Es así como se puede analizar para cada una de las características, que tan determinada se encuentra la variable objetivo cuando tenemos el conocimiento de la característica. El problema de este criterio es que nos sirve para variables discretas, por lo que solo se utiliza para la determinación del sueldo promedio al cuarto año, ya que esta variable se encuentra agrupada.
 
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Random%20Forest%20Ingresos.png)
 
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Mutual%20Info%20Ingresos.png)
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Random%20Forest%20Empleabilidad.png)
 
 ### Clustering de los datos
+
+
 
 ## Análisis
 
