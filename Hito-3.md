@@ -151,7 +151,7 @@ Los resultados obtenidos mediante el análisis de incidencia de las variables, u
 
 En la empleabilidad éstos resultados fueron incluso más notorios, ya que la variable de mayor incidencia tenía cerca de un 16% de porcentaje de incidencia, seguida por una con el 10%. En comparación con la importancia de las distintas variables en el ingreso, cuya variable de mayor incidencia obtiene un resultado de 9.5% con el método de Random Forest, se puede observar que las variables que poseen gran importancia para una variable objetivo, suelen poseerlo también para la otra, aunque también algunas hay diferencias notorias, como se puede ver en el número de matrículas femeninas, la cuál tiene una incidencia considerable para empleabilidad, pero casi nula para ingresos.
 
-Mediante el uso de Mutual Information, se consiguió dar un poco más de validez a los resultados obtenidos mediante Random Forest, ya que casi todas la variables que tenían gran incidencia en uno de los métodos también presentaba lo mismo en el otro y lo mismo para las de baja incidencia.
+Mediante el uso de Mutual Information, se consiguió dar más validez a los resultados obtenidos mediante Random Forest, ya que la mayoría de las variables que tenían gran incidencia en uno de los métodos también presentaba un nivel de incidencia importante en el otro, y lo mismo para las variables de baja incidencia.
 
 ### Clustering
 
