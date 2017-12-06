@@ -165,11 +165,15 @@ A diferencia de los resultados de K-Means, con CJA se pudo observar un mejor clu
 
 ## Conclusiones
 
-Con base en el trabajo realizado se puede concluir que efectivamente existen relaciones notables variables específicas y el resultado esperado para ingresos o empleabilidad de las distintas carreras, ya que de no existir todas las variables deberían presentar un porcentaje de incidencia similar, a diferencia de lo observado.
+Se realizó un trabajo completo de minería de datos, el cual va desde limpieza y selección de datos, preprocesamiento, unión de bases de datos, pasando por etapas de machine learning que incluyen el uso de técnicas de clasificación, técnicas de selección de características y de clustering.
 
-También es posible aseverar que existen grupos medianamente bien definidos dentro de los datos utilizados, pero que no están tan claramente separados como se pensó en un principio, por lo que no sirve cualquier método de clustering para obtener los resultados deseados.
+Con base en el trabajo realizado se puede concluir que efectivamente existen variables de las instituciones que son más decisivas que otras a la hora de determinar el ingreso y la empleabilidad que tendrá una carrera, lo cual se pueden notar claramente en los tres gráficos de barras mostrados en los resultados. Algunas de estas variables que son importantes a la hora de determinar los ingresos de las carreras son por ejemplo el área del conocimiento, el Arancel anual de las carreras, el porcentaje de alumnos provenientes de alumnos subvencionados, el promedio PSU de los alumnos matriculados, entre otras. Dentro de las variables importantes a la hora de determinar la empleabilidad de las carreras destacan la duración formal de la carrera, el nivel formativo, el área del conocimiento, entre otras.
 
-De forma más general se puede concluir que la hipótesis inicial era correcta, que efectivamente existen grupos definidos y un sesgo de distintas variables a la hora de determinar ingresos o empleabilidad, aunque muchas veces estos no son los esperados según el conocimiento popular donde algunas variables se esperan que tengan un impacto mayor a lo observado. 
+Se destaca que este estudio presenta importancias y correlaciones, sin embargo se debe destacar que **correlación no implica causalidad**, aunque la sugiere, es así como el estudio realizado puede servir como referencia a un experto en áreas de la educación para realizar un estudio más exhaustivo de estos temas.
+
+Por otro lado, respecto a los métodos de clustering, es posible aseverar que existen grupos medianamente bien definidos dentro de los datos utilizados, pero que no están tan claramente separados como se pensó en un principio y no sirve cualquier método de clustering para obtener los resultados deseados. Se destaca sin embargo que mediante los métodos de clustering se pudieron encontrar grupos de carrera similares entre si y que difieren del resto, como son el caso de carreras de CFT e IP's, carreras como medicina y odontología, ingenierías y carreras humanistas.
+
+De forma más general, se puede concluir que nuestra hipótesis inicial era correcta, y que efectivamente existen sesgos de distintas variables a la hora de determinar los ingresos o la empleabilidad, pero muchas veces estos no son los esperados como dicta la cultura general o algunas variables que se esperan tengan un impacto mayor no lo tienen. 
 
 ## Trabajo futuro
 
