@@ -131,6 +131,16 @@ Tal como pasó con K-Means, se observa que 5 clusters parecieran ser el número 
 
 ![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/aglomerativotsne.png)
 
+Una vez extraídos los clusters se proceden a analizar las carreras que los conforman, obteniendo los siguientes 5 clusters y sus carreras representativas:
+
+1. Centros de Formación Técnica, Institutos Profesionales
+2. Carreras de Medicina y Odontología
+3. Carreras como Psicología, publicidad y periodismo.
+4. Ingenierías civiles en Universidades como UTEM, U. de la Serena, U. del Bio-Bio.
+5. Ingenierías civiles en Universidades como USACH, UTFSM, Universidad de Concepción.
+
+Es importante destacar que si bien estas no son las únicas carreras que conforman cada cluster, son las más representativas (ya que eran las carreras más repetidas dentro de cada cluster).
+
 ## Análisis
 
 ### Importancia de variables
@@ -145,7 +155,7 @@ Mediante el uso de Mutual Information, se consiguió dar un poco más de validez
 
 #### K-Means
 
-Los resultados obtenidos mediante el desarrollo de clusters con el método de K-Means dejaron bastante que desear, ya que la visualización tSNE, que se supone mantiene de cierta manera los clusters reales, mezcló completamente los datos, sin posibilidades de discernir claramente un cluster de otro
+Los resultados obtenidos mediante el desarrollo de clusters con el método de K-Means dejaron bastante que desear, ya que la visualización tSNE, que debiese mantener de cierta manera los clusters reales, mezcló completamente los datos, sin posibilidades de discernir claramente un cluster de otro
 
 #### Clustering Aglomerativo
 
@@ -153,7 +163,7 @@ A diferencia de K-Means, aquí si se pudo observar un mejor proceso de clusterin
 
 ## Conclusiones
 
-A partir del trabajo realizado, se puede concluir que efectivamente existen relaciones notables entre algunas variables y el resultado esperado para ingresos o empleabilidad de las distintas carreras, ya que de no existir, todas las variables tendrían un porcentaje de incidencia más o menos igual, cosa que no se dio.
+A partir del trabajo realizado, se puede concluir que efectivamente existen relaciones notables entre algunas variables y el resultado esperado para ingresos o empleabilidad de las distintas carreras, ya que de no existir, todas las variables tendrían un porcentaje de incidencia similar, cosa que no se dio.
 
 Por otro lado, es posible aseverar que existen grupos medianamente bien definidos dentro de los datos utilizados, pero que no están tan claramente separados como se pensó en un principio y no sirve cualquier método de clustering para obtener los resultados deseados.
 
