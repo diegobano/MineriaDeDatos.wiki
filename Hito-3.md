@@ -89,9 +89,17 @@ Random forest es un método de clasificación o regresión basado en árboles de
 
 El criterio de información mutua es similar a random forest, ya que indica que tan determinada esta una característica cuando tenemos el conocimiento de otra, esto a través de criterios de entropía. Es así como se puede analizar para cada una de las características, que tan determinada se encuentra la variable objetivo cuando tenemos el conocimiento de la característica. El problema de este criterio es que nos sirve para variables discretas, por lo que solo se utiliza para la determinación del sueldo promedio al cuarto año, ya que esta variable se encuentra agrupada.
 
+Una vez aplicados los métodos se obtienen los siguientes resultados:
+
+En la imagen a continuación se muestra el como influyen las distintas variables a la hora de determinar el ingreso promedio por carrera, determinado mediante el método de random forest. De arriba hacia abajo disminuye la importancia de la variable en la determinación de los ingresos. Se destaca que el color de cada barra representa la indicencia de la misma variable pero en la determinación de la empleabilidad; de modo de realizar una comparativa y observar en un mismo gráfico como afectan las características en ingresos y empleabilidad.
+
 ![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Random%20Forest%20Ingresos.png)
 
+El siguiente gráfico nos muestra la importancia de las variables en la determinación de los ingresos pero extraídas mediante el método de mutual information. Se destaca que los colores corresponden también a la importancia en la determinación de los ingresos pero extraída mediante random forest (lo cual corresponde al gráfico anterior); así, se observa que hay una tendencia de las variables de más arriba a ser rojas (alta importancia) y al bajar las variables en su mayoría son amarillas (poca importancia)
+
 ![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Mutual%20Info%20Ingresos.png)
+
+Por último, en el siguiente gráfico se observa la importancia de las variables en la empleabilidad de las carreras, extraída mediante el método de random forest regression. El color representa la importancia en los ingresos extraída también mediante random forest (primer gráfico).
 
 ![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/Random%20Forest%20Empleabilidad.png)
 
