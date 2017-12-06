@@ -107,7 +107,7 @@ Para el método k-means se propone realizar la determinación del número óptim
 
 Como se puede observar en la imagen, el número óptimo de clusters se obtiene con 5 grupos, ya que a partir de este momento la diferencia en error con más clusters se va haciendo más pequeña.
 
-Una vez determinado el número de clusters a generar, se procedió a generar dichos clusters y, para poder observar de manera visual qué tan buenos eran, se utilizó la herramienta tSNE, la que realiza una visualización de los datos en dos dimensiones, independiente de las dimensiones originales. Este método además se caracteriza porque mantiene la lógica de los clusters al realizar la visualización, de modo que si los distintos grupos generados presentan diferencias notables entre sí, la visualización debiera mostrarlos claramente como grupos independientes entre sí.
+Una vez determinado el número de clusters, se procedió a generar éstos y para poder observar de manera visual su calidad se utilizó la herramienta tSNE, que reduce mediante un método no linear a dos dimensiones el dataset, haciendo una proyección de las dimensiones originales, lo que luego fue visualizado como un scatter plot. Este método se caracteriza porque mantiene la lógica de los clusters al realizar la visualización, de modo que si los distintos grupos generados presentan diferencias notables entre sí, la visualización debiera mostrarlos claramente como grupos independientes entre sí.
 
 Los resultados obtenidos de una de las oportunidades en que se aplicó este método se puede observar a continuación:
 
