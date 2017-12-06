@@ -14,4 +14,4 @@ Las distintas secciones de la página son:
 
 * ### [Hito 3](https://github.com/diegobano/MineriaDeDatos/wiki/Hito-3)
 
-    En esta entrega final, se explican nuevamente las hipótesis y un resumen del proyecto realizado, junto con algunos experimentos para validar dichas hipótesis.
+    En esta entrega final, se explican nuevamente las hipótesis y objetivos y un resumen del proyecto realizado, junto con los experimentos realizados para validar dichas hipótesis y objetivos. Se analizan los resultados y se presentan las conclusiones del proyecto. Se deja propuesto un trabajo futuro. 
