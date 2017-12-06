@@ -99,13 +99,29 @@ El criterio de información mutua es similar a random forest, ya que indica que 
 
 El segundo objetivo del proyecto corresponde a caracterizar y agrupar los datos de una mejor manera, para presentar un mejor entendimiento de los mismos; para esto se propone realizar clustering de los datos mediante dos técnicas, la primera corresponde a la clásica técnica de clustering k-means, mientras que la segunda corresponde al método de clustering jerárquico aglomerativo.
 
+#### K-Means
+
 Para el método k-means se propone realizar la determinación del número óptimo de clusters mediante el método del codo, consistente en graficar la función objetivo vs el número de clusters realizados, presentando los siguientes resultados:
 
 ![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/codo.png)
 
 Como se puede observar en la imagen, el número óptimo de clusters se obtiene con 5 grupos, ya que a partir de este momento la diferencia en error con más clusters se va haciendo más pequeña.
 
-Una vez determinado el número de clusters a generar
+Una vez determinado el número de clusters a generar, se procedió a generar dichos clusters y, para poder observar de manera visual qué tan buenos eran, se utilizó la herramienta tSNE, la que realiza una visualización de los datos en dos dimensiones, independiente de las dimensiones originales. Este método además se caracteriza porque mantiene la lógica de los clusters al realizar la visualización, de modo que si los distintos grupos generados presentan diferencias notables entre sí, la visualización debiera mostrarlos claramente como grupos independientes entre sí.
+
+Los resultados obtenidos de una de las oportunidades en que se aplicó este método se puede observar a continuación:
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/kmeans.png)
+
+#### Clustering Jerárquico
+
+Luego de obtener los resultados de K-Means, se propuso utilizar el método de clustering jerárquico para intentar mejorar los resultados. Luego de probar con los distintos métodos (avarage, complete, ward, etc), se obtuvo la siguiente visualización de los clusters al utilizar el método ward, considerado que fue el método ward el mejor de todos ya que era el que generaba una diferencia más clara entre los distintos números de clusters:
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/aglomerativo.png)
+
+Tal como pasó con K-Means, se observa que 5 clusters parecieran ser el número óptimo de estos, dado que de ahí hacia arriba el error asociado a dividir con más clusters disminuye muy poco (visible en la diferencia de altura entre la línea que separa dos clusters, con las líneas hijas de esta que separan en dos clusters más cada una). Al igual que con el clustering K-Means, se procedió a realizar la misma visualización usando tSNE, pero etiquetando los elementos con las grupos obtenidos mediante clustering jerárquico, obteniendo el siguiente resultado:
+
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/aglomerativotsne.png)
 
 ## Análisis
 
