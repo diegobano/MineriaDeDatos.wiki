@@ -145,6 +145,8 @@ Es importante destacar que si bien estas no son las únicas carreras que conform
 
 ### Importancia de variables
 
+Lo primero a destacar en esta sección es que el estudio realizado determina correlaciones y la importancia de las variables a la hora de determinar tanto la empleabilidad como el ingreso promedio, sin embargo no se debe olvidar que **correlación no implica causalidad**, por lo que no necesariamente las relaciones vistas anteriormente significan implicancias.
+
 Los resultados obtenidos mediante el análisis de incidencia de las variables, utilizando tanto el método de Random Forest como el de Mutual Information, indican que sí existe una relación notoria entre algunas variables y el resultado de la función objetivo, ya que la incidencia de algunas como el arancel o el nombre de la carrera, tienen un efecto mucho mayor sobre los ingresos al cuarto año que otra variables, como el tipo de la institución y cuántas mujeres se matricularon o titularon en la carrera.
 
 En cuanto a la empleabilidad, estos resultados fueron un poco más notorios, ya que la variable de mayor incidencia tenía cerca de un 16% de porcentaje de incidencia, seguida por una con el 10%. En comparación con la importancia de las distintas variables en el ingreso, cuya variable de mayor incidencia obtiene un resultado de 9.5% con el método de Random Forest, se puede observar que las variables con una gran importancia para uno, suelen serlo también para el otro, pero de todas maneras hay diferencias notorias en variables como el número de matrículas femeninas, la cuál tiene una incidencia considerable para empleabilidad, pero casi nula para ingresos.
