@@ -167,9 +167,9 @@ A diferencia de los resultados de K-Means, con CJA se pudo observar un mejor clu
 
 Con base en el trabajo realizado se puede concluir que efectivamente existen relaciones notables variables específicas y el resultado esperado para ingresos o empleabilidad de las distintas carreras, ya que de no existir todas las variables deberían presentar un porcentaje de incidencia similar, a diferencia de lo observado.
 
-Por otro lado, es posible aseverar que existen grupos medianamente bien definidos dentro de los datos utilizados, pero que no están tan claramente separados como se pensó en un principio y no sirve cualquier método de clustering para obtener los resultados deseados.
+También es posible aseverar que existen grupos medianamente bien definidos dentro de los datos utilizados, pero que no están tan claramente separados como se pensó en un principio, por lo que no sirve cualquier método de clustering para obtener los resultados deseados.
 
-De forma más general, se puede concluir que nuestra hipótesis inicial era correcta, y que efectivamente existen grupos definidos y un sesgo de distintas variables a la hora de determinar los ingresos o la empleabilidad, pero muchas veces estos no son los esperados como dicta la cultura general o algunas variables que se esperan tengan un impacto mayor no lo tienen. 
+De forma más general se puede concluir que la hipótesis inicial era correcta, que efectivamente existen grupos definidos y un sesgo de distintas variables a la hora de determinar ingresos o empleabilidad, aunque muchas veces estos no son los esperados según el conocimiento popular donde algunas variables se esperan que tengan un impacto mayor a lo observado. 
 
 ## Trabajo futuro
 
