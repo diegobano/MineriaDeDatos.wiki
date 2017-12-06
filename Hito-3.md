@@ -157,7 +157,7 @@ Mediante el uso de Mutual Information, se consiguió dar más validez a los resu
 
 #### K-Means
 
-Los resultados obtenidos mediante el desarrollo de clusters con el método de K-Means dejaron bastante que desear, ya que la visualización tSNE, que debiese mantener de cierta manera los clusters reales, mezcló completamente los datos, sin posibilidades de discernir claramente un cluster de otro
+Los resultados obtenidos mediante el desarrollo de clusters con el método de K-Means no fueron satisfactorios, ya que como msotró la visualización tSNE, que debiese mantener la topología de los clusters reales, mostró datos completamente mezclados,  en donde no se puede discernir en las dimensiones de la proyección entre clústers.
 
 #### Clustering Aglomerativo
 
