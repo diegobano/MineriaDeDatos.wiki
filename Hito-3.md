@@ -161,7 +161,9 @@ Los resultados obtenidos mediante el desarrollo de clusters con el método de K-
 
 #### Clustering Aglomerativo
 
-A diferencia de los resultados de K-Means, con CJA se pudo observar un mejor clustering, ya que la visualización mediante tSNE mostró clusters claramente diferenciados entre ellos, pese a que éstos quedaran repartidos a lo largo de la visualización en vez de  mostrarse concentrados en una sola área por clúster.
+A diferencia de los resultados de K-Means, con Clustering Jerárquico aglomerativo se pudo realizar un mejor clustering, ya que la visualización mediante tSNE mostró clusters claramente diferenciados entre ellos, pese a que éstos quedaran repartidos a lo largo de la visualización en vez de  mostrarse concentrados en una sola área por cluster. 
+
+Se comprobó que existen carreras que difieren entre si en cada cluster y que existen grupos bien definidos de carrera al definir cada uno de los 5 clusters.
 
 ## Conclusiones
 
