@@ -101,7 +101,11 @@ El segundo objetivo del proyecto corresponde a caracterizar y agrupar los datos 
 
 Para el método k-means se propone realizar la determinación del número óptimo de clusters mediante el método del codo, consistente en graficar la función objetivo vs el número de clusters realizados, presentando los siguientes resultados:
 
-![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/ElbowMethod.png)
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/codo.png)
+
+Como se puede observar en la imagen, el número óptimo de clusters se obtiene con 5 grupos, ya que a partir de este momento la diferencia en error con más clusters se va haciendo más pequeña.
+
+Una vez determinado el número de clusters a generar
 
 ## Análisis
 
