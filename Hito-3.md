@@ -165,7 +165,7 @@ A diferencia de los resultados de K-Means, con CJA se pudo observar un mejor clu
 
 ## Conclusiones
 
-A partir del trabajo realizado, se puede concluir que efectivamente existen relaciones notables entre algunas variables y el resultado esperado para ingresos o empleabilidad de las distintas carreras, ya que de no existir, todas las variables tendrían un porcentaje de incidencia similar, cosa que no se dio.
+Con base en el trabajo realizado se puede concluir que efectivamente existen relaciones notables variables específicas y el resultado esperado para ingresos o empleabilidad de las distintas carreras, ya que de no existir todas las variables deberían presentar un porcentaje de incidencia similar, a diferencia de lo observado.
 
 Por otro lado, es posible aseverar que existen grupos medianamente bien definidos dentro de los datos utilizados, pero que no están tan claramente separados como se pensó en un principio y no sirve cualquier método de clustering para obtener los resultados deseados.
 
