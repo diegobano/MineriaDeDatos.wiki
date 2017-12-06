@@ -117,7 +117,7 @@ Los resultados obtenidos de una de las oportunidades en que se aplicó este mét
 
 Luego de obtener los resultados de K-Means, se propuso utilizar el método de clustering jerárquico para intentar mejorar los resultados. Luego de probar con los distintos métodos (avarage, complete, ward, etc), se obtuvo la siguiente visualización de los clusters al utilizar el método ward, considerado que fue el método ward el mejor de todos ya que era el que generaba una diferencia más clara entre los distintos números de clusters:
 
-![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/aglomerativo.png)
+![](https://github.com/diegobano/MineriaDeDatos/blob/master/images/CJA%20ward.png)
 
 Tal como pasó con K-Means, se observa que 5 clusters parecieran ser el número óptimo de estos, dado que de ahí hacia arriba el error asociado a dividir con más clusters disminuye muy poco (visible en la diferencia de altura entre la línea que separa dos clusters, con las líneas hijas de esta que separan en dos clusters más cada una). Al igual que con el clustering K-Means, se procedió a realizar la misma visualización usando tSNE, pero etiquetando los elementos con las grupos obtenidos mediante clustering jerárquico, obteniendo el siguiente resultado:
 
