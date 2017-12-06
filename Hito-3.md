@@ -173,8 +173,8 @@ De forma más general se puede concluir que la hipótesis inicial era correcta, 
 
 ## Trabajo futuro
 
-Como trabajo futuro se propone realizar un análisis comparativo cronológico, contrastando datos y resultados actuales con datos de años anteriores y de esta manera verificar como han cambiado los resultados en el tiempo. También se propone la comparación con datos de otros países, contrastando con países más desarrollados y países menos desarrollados.
+Como trabajo futuro se propone realizar un análisis comparativo cronológico, contrastando datos y resultados actuales con datos de años anteriores y de esta manera verificar el cambio de los resultados respecto al tiempo. También se propone la comparación con datos de otros países, contrastando con países más desarrollados y países menos desarrollados.
 
-Se propone una mejor interpretación de los clusters formados, verificando que características definen a estos clusters, más que solo que instituciones formaban cada uno de estos clusters.
+Se propone una mejor interpretación de los clusters formados, verificando qué características definen a estos clusters, más que solo que instituciones que formaban cada uno de estos clusters.
 
-Por último se plantea la utilización de reglas de asociación que permitan determinar el como inciden las variables y que variables tienden a aparecer juntas, como por ejemplos altos sueldos junto a altos aranceles, etc.
+Por último se plantea la utilización de reglas de asociación que permitan determinar el cómo inciden las variables y que variables tienden a aparecer juntas, como por ejemplos altos sueldos junto a altos aranceles, etc.
