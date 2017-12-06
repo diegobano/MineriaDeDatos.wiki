@@ -133,11 +133,23 @@ En cuanto a la empleabilidad, estos resultados fueron un poco más notorios, ya 
 
 Mediante el uso de Mutual Information, se consiguió dar un poco más de validez a los resultados obtenidos mediante Random Forest, ya que casi todas la variables que tenían gran incidencia en uno de los métodos también presentaba lo mismo en el otro y lo mismo para las de baja incidencia.
 
-### Clustering K-Means
+### Clustering
+
+#### K-Means
+
+Los resultados obtenidos mediante el desarrollo de clusters con el método de K-Means dejaron bastante que desear, ya que la visualización tSNE, que se supone mantiene de cierta manera los clusters reales, mezcló completamente los datos, sin posibilidades de discernir claramente un cluster de otro
+
+#### Clustering Aglomerativo
+
+A diferencia de K-Means, aquí si se pudo observar un mejor proceso de clustering, ya que la visualización con tSNE mostró los clusters claramente diferenciados uno del otro, aunque igual estos quedaron repartidos a lo largo de la visualización en vez de estar cada cluster concentrado en un lugar.
 
 ## Conclusiones
 
+A partir del trabajo realizado, se puede concluir que efectivamente existen relaciones notables entre algunas variables y el resultado esperado para ingresos o empleabilidad de las distintas carreras, ya que de no existir, todas las variables tendrían un porcentaje de incidencia más o menos igual, cosa que no se dio.
 
+Por otro lado, es posible aseverar que existen grupos medianamente bien definidos dentro de los datos utilizados, pero que no están tan claramente separados como se pensó en un principio y no sirve cualquier método de clustering para obtener los resultados deseados.
+
+De forma más general, se puede concluir que nuestra hipótesis inicial era correcta, y que efectivamente existen grupos definidos y un sesgo de distintas variables a la hora de determinar los ingresos o la empleabilidad, pero muchas veces estos no son los esperados como dicta la cultura general o algunas variables que se esperan tengan un impacto mayor no lo tienen. 
 
 ## Trabajo futuro
 
