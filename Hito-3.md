@@ -125,7 +125,15 @@ Tal como pasó con K-Means, se observa que 5 clusters parecieran ser el número 
 
 ## Análisis
 
+### Importancia de variables
 
+Los resultados obtenidos mediante el análisis de incidencia de las variables, utilizando tanto el método de Random Forest como el de Mutual Information, indican que sí existe una relación notoria entre algunas variables y el resultado de la función objetivo, ya que la incidencia de algunas como el arancel o el nombre de la carrera, tienen un efecto mucho mayor sobre los ingresos al cuarto año que otra variables, como el tipo de la institución y cuántas mujeres se matricularon o titularon en la carrera.
+
+En cuanto a la empleabilidad, estos resultados fueron un poco más notorios, ya que la variable de mayor incidencia tenía cerca de un 16% de porcentaje de incidencia, seguida por una con el 10%. En comparación con la importancia de las distintas variables en el ingreso, cuya variable de mayor incidencia obtiene un resultado de 9.5% con el método de Random Forest, se puede observar que las variables con una gran importancia para uno, suelen serlo también para el otro, pero de todas maneras hay diferencias notorias en variables como el número de matrículas femeninas, la cuál tiene una incidencia considerable para empleabilidad, pero casi nula para ingresos.
+
+Mediante el uso de Mutual Information, se consiguió dar un poco más de validez a los resultados obtenidos mediante Random Forest, ya que casi todas la variables que tenían gran incidencia en uno de los métodos también presentaba lo mismo en el otro y lo mismo para las de baja incidencia.
+
+### Clustering K-Means
 
 ## Conclusiones
 
